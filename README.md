@@ -1,9 +1,9 @@
-# High Valyrian Dictionary — Free 400 Words
+# High Valyrian Dictionary — 400+ Words with Meanings
 
-A free 400-word High Valyrian dictionary with meanings and pronunciations, from Game of Thrones / House of the Dragon.
+High Valyrian Translators is a free translator and dictionary for High Valyrian, the language of House Targaryen in House of the Dragon and Game of Thrones. Use the full online dictionary with 400+ attested words and meanings, the free translator, phrases, and name generator.
 
-- 📖 Read it online: https://highvalyriantranslators.com/high-valyrian-dictionary/
-- 🔤 Free translator: https://highvalyriantranslators.com/english-to-high-valyrian-translator/
-- 🌐 Website: https://highvalyriantranslators.com
+- [High Valyrian Dictionary](https://highvalyriantranslators.com/high-valyrian-dictionary/)
+- [High Valyrian Translators](https://highvalyriantranslators.com)
+- [High Valyrian MCP Server on GitHub](https://github.com/hvrdp-lab/hv-mcp)
 
 The full dictionary PDF is included in this repository (high-valyrian-dictionary.pdf).
